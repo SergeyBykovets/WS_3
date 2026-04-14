@@ -1,0 +1,10 @@
+20:22:20 **** Incremental Build of configuration Debug for project WS3 ****
+make -j12 all 
+arm-none-eabi-size  WS3.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7980	     12	   1644	   9636	   25a4	WS3.elf
+Finished building: default.size.stdout
+ 
+
+20:22:20 Build Finished. 0 errors, 0 warnings. (took 133ms)
+
